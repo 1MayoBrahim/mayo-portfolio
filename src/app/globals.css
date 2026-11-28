@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0A0B0D;
+  --color-vellum: #0F1114;
+  --color-line: #1C1F24;
+  --color-line-strong: #2A2E35;
+  --color-text: #E6E8EC;
+  --color-muted: #7B8390;
+  --color-signal: #D7FF3E;
+  --color-signal-dim: rgba(215, 255, 62, 0.14);
+  --color-data: #4FC3FF;
+  --color-data-dim: rgba(79, 195, 255, 0.12);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-4xl: 48px;
+  --text-5xl: 64px;
+  --text-6xl: 88px;
+  --text-7xl: 128px;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --ease-signal: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 180ms;
+  --duration-std: 320ms;
+  --duration-enter: 560ms;
+  --duration-cine: 900ms;
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 5rem;
+  }
+  main:focus { outline: none; }
+  body {
+    background: var(--color-ink);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    font-size: var(--text-base);
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--color-signal); color: var(--color-ink); }
+  :focus-visible {
+    outline: 2px solid var(--color-signal);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .grid-overlay::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background-image:
+      linear-gradient(to right, rgba(230, 232, 236, 0.02) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(230, 232, 236, 0.02) 1px, transparent 1px);
+    background-size: 32px 32px;
+    mask-image: radial-gradient(ellipse at 50% 30%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.4) 70%, transparent 100%);
+  }
+}
+
+@layer components {
+  .mono {
+    font-family: var(--font-mono);
+    font-feature-settings: "ss01", "ss02", "zero", "calt";
+    letter-spacing: 0.02em;
+  }
+  .rule { height: 1px; background: var(--color-line); width: 100%; }
+  .rule-strong { height: 1px; background: var(--color-line-strong); }
+  .crosshair { position: relative; }
+  .crosshair::before,
+  .crosshair::after,
+  .crosshair > .ch-tl,
+  .crosshair > .ch-br {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-color: var(--color-line-strong);
+    border-style: solid;
+    pointer-events: none;
+  }
+  .crosshair::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
+  .crosshair::after  { top: -1px; right: -1px; border-width: 1px 1px 0 0; }
+  .crosshair > .ch-tl { bottom: -1px; left: -1px; border-width: 0 0 1px 1px; }
+  .crosshair > .ch-br { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; }
+  .tick-rule {
+    height: 10px;
+    background-image: linear-gradient(to right, var(--color-line) 1px, transparent 1px);
+    background-size: 8px 100%;
+    opacity: 0.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 150ms !important;
+    scroll-behavior: auto !important;
+  }
+}

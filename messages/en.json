@@ -1,0 +1,134 @@
+{
+  "common": {
+    "openToWork": "Open to work",
+    "getInTouch": "Get in touch",
+    "visitLive": "Visit live",
+    "fullCaseStudy": "Full case study",
+    "backToWork": "Back to selected work",
+    "preview": "Preview",
+    "close": "Close",
+    "home": "Home",
+    "skipToContent": "Skip to content",
+    "switchToFrench": "FR",
+    "switchToEnglish": "EN"
+  },
+  "nav": {
+    "ariaLabel": "Primary",
+    "index": "Index",
+    "selectedWork": "Selected Work"
+  },
+  "hero": {
+    "annotationLabel": "HERO · INDEX",
+    "buildLabel": "v0.1 · build.a",
+    "availability": "Available · Montréal · Remote",
+    "headlineLine1": "I design and engineer",
+    "headlineLine2": "digital systems",
+    "headlineAccent1": "from the interface",
+    "headlineMid": "people touch",
+    "headlineAccent2": "to the infrastructure",
+    "headlineAccent3": "they never see.",
+    "bio": "Full-stack software developer in Montréal. I build end-to-end: web, APIs, data, cloud infrastructure, AI integration, and automation.",
+    "currently": "Currently:",
+    "seeWork": "See selected work",
+    "startProject": "Start a project",
+    "stackLabel": "Stack",
+    "stackValue": "TypeScript · Next.js · Node",
+    "infraLabel": "Infrastructure",
+    "infraValue": "Linux · Docker · Nginx · CI/CD",
+    "leverageLabel": "Leverage",
+    "leverageValue": "AI integration · Automation"
+  },
+  "sectionTransition": {
+    "transitionTag": "Transition",
+    "next": "Next",
+    "workNextLabel": "Selected Work",
+    "workNextSub": "Case studies — not screenshots. The systems behind Bramasoft, MedScanPlus, BramaFlow and more."
+  },
+  "work": {
+    "annotationLabel": "SELECTED WORK · CASE STUDIES",
+    "headlinePre": "The systems",
+    "headlineAccent": "behind the pixels.",
+    "intro": "Not a gallery. Each entry is an engineering story — context, decisions, trade-offs, what I would build differently next time. Public-site content is cited; private details stay behind placeholder blocks until confirmed.",
+    "filterAria": "Filter projects by category",
+    "showingOf": "Showing {visible} of {total}",
+    "emptyCategory": "No entries in this category yet.",
+    "terminalLabel": "{visible} of {total} · more experiments in the Lab",
+    "dataCaption": "data · src/data/projects.ts",
+    "filters": {
+      "all": "All",
+      "product": "Products",
+      "public-sector": "Public sector",
+      "client": "Client work",
+      "experiment": "Experiments"
+    },
+    "previewAria": "Preview {name}"
+  },
+  "status": {
+    "production": "In production",
+    "in-development": "In development",
+    "concept": "Concept",
+    "ongoing": "Ongoing",
+    "archived": "Archived"
+  },
+  "verifiedBy": {
+    "public-site": "public site",
+    "founder-brief": "founder brief",
+    "placeholder": "placeholder"
+  },
+  "caseStudy": {
+    "breadcrumbAria": "Breadcrumb",
+    "specSheet": "SPEC SHEET",
+    "role": "Role",
+    "period": "Period",
+    "sectors": "Sectors",
+    "disciplines": "Disciplines",
+    "stackHeading": "STACK",
+    "stackRows": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "data": "Data",
+      "cloud": "Cloud / DevOps",
+      "ai": "AI",
+      "cms": "CMS / Business",
+      "other": "Other"
+    },
+    "narrative": {
+      "context": "Context",
+      "problem": "Problem",
+      "architecture": "Architecture",
+      "decisions": "Decisions",
+      "challenges": "Challenges",
+      "outcome": "Outcome",
+      "next": "What I'd build next"
+    },
+    "placeholder": {
+      "label": "Detail in progress",
+      "body": "The {what} for this case study is being written up — reach out if you want the current draft."
+    },
+    "related": "Also",
+    "notFoundLabel": "404 · CASE STUDY NOT FOUND",
+    "notFoundHeadline": "No system with that id.",
+    "notFoundBody": "The project you are looking for either moved, was never published, or exists only in the lab."
+  },
+  "preview": {
+    "label": "PREVIEW"
+  },
+  "topology": {
+    "caption": "FIG · 01 — Production topology",
+    "liveTag": "Live",
+    "title": "Production topology",
+    "desc": "Nine nodes — User, Edge/CDN, Next.js runtime, API layer, Auth, Database, Cloud, AI services, Observability — connected by nine directional edges.",
+    "hoverHint": "Hover any node — paths highlight.",
+    "nodeStats": "9 nodes · 9 edges · 1 observer"
+  },
+  "notFound": {
+    "label": "404 · PAGE NOT FOUND",
+    "headline": "Signal lost.",
+    "body": "No system responds on that address. Return to the index."
+  },
+  "footer": {
+    "builtBy": "Built & deployed by",
+    "allRights": "All rights reserved",
+    "versionTag": "v0.1 · prototype"
+  }
+}

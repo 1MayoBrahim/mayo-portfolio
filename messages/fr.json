@@ -1,0 +1,134 @@
+{
+  "common": {
+    "openToWork": "Ouvert aux opportunités",
+    "getInTouch": "Me contacter",
+    "visitLive": "Voir en ligne",
+    "fullCaseStudy": "Étude de cas complète",
+    "backToWork": "Retour aux projets",
+    "preview": "Aperçu",
+    "close": "Fermer",
+    "home": "Accueil",
+    "skipToContent": "Aller au contenu",
+    "switchToFrench": "FR",
+    "switchToEnglish": "EN"
+  },
+  "nav": {
+    "ariaLabel": "Principale",
+    "index": "Index",
+    "selectedWork": "Projets"
+  },
+  "hero": {
+    "annotationLabel": "ACCUEIL · INDEX",
+    "buildLabel": "v0.1 · build.a",
+    "availability": "Disponible · Montréal · Télétravail",
+    "headlineLine1": "Je conçois et développe",
+    "headlineLine2": "des systèmes numériques",
+    "headlineAccent1": "de l'interface",
+    "headlineMid": "que l'on touche",
+    "headlineAccent2": "à l'infrastructure",
+    "headlineAccent3": "que l'on ne voit jamais.",
+    "bio": "Développeur full-stack à Montréal. Je construis de bout en bout : web, APIs, données, infrastructure cloud, intégration IA et automatisation.",
+    "currently": "Actuellement :",
+    "seeWork": "Voir les projets",
+    "startProject": "Démarrer un projet",
+    "stackLabel": "Stack",
+    "stackValue": "TypeScript · Next.js · Node",
+    "infraLabel": "Infrastructure",
+    "infraValue": "Linux · Docker · Nginx · CI/CD",
+    "leverageLabel": "Levier",
+    "leverageValue": "Intégration IA · Automatisation"
+  },
+  "sectionTransition": {
+    "transitionTag": "Transition",
+    "next": "Suivant",
+    "workNextLabel": "Projets sélectionnés",
+    "workNextSub": "Études de cas — pas des captures d'écran. Les systèmes derrière Bramasoft, MedScanPlus, BramaFlow et d'autres."
+  },
+  "work": {
+    "annotationLabel": "PROJETS · ÉTUDES DE CAS",
+    "headlinePre": "Les systèmes",
+    "headlineAccent": "derrière les pixels.",
+    "intro": "Pas une galerie. Chaque entrée est une histoire d'ingénierie — contexte, décisions, compromis, ce que je construirais différemment la prochaine fois. Le contenu des sites publics est cité ; les détails privés restent derrière des blocs réservés jusqu'à confirmation.",
+    "filterAria": "Filtrer les projets par catégorie",
+    "showingOf": "Affichage de {visible} sur {total}",
+    "emptyCategory": "Aucune entrée dans cette catégorie pour l'instant.",
+    "terminalLabel": "{visible} sur {total} · plus d'expériences au Lab",
+    "dataCaption": "données · src/data/projects.ts",
+    "filters": {
+      "all": "Tout",
+      "product": "Produits",
+      "public-sector": "Secteur public",
+      "client": "Clients",
+      "experiment": "Expériences"
+    },
+    "previewAria": "Aperçu de {name}"
+  },
+  "status": {
+    "production": "En production",
+    "in-development": "En développement",
+    "concept": "Concept",
+    "ongoing": "En cours",
+    "archived": "Archivé"
+  },
+  "verifiedBy": {
+    "public-site": "site public",
+    "founder-brief": "brief du fondateur",
+    "placeholder": "provisoire"
+  },
+  "caseStudy": {
+    "breadcrumbAria": "Fil d'Ariane",
+    "specSheet": "FICHE TECHNIQUE",
+    "role": "Rôle",
+    "period": "Période",
+    "sectors": "Secteurs",
+    "disciplines": "Disciplines",
+    "stackHeading": "STACK",
+    "stackRows": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "data": "Données",
+      "cloud": "Cloud / DevOps",
+      "ai": "IA",
+      "cms": "CMS / Métier",
+      "other": "Autre"
+    },
+    "narrative": {
+      "context": "Contexte",
+      "problem": "Problème",
+      "architecture": "Architecture",
+      "decisions": "Décisions",
+      "challenges": "Défis",
+      "outcome": "Résultat",
+      "next": "Ce que je construirais ensuite"
+    },
+    "placeholder": {
+      "label": "Détail en préparation",
+      "body": "La section {what} de cette étude de cas est en cours de rédaction — contactez-moi pour la version actuelle."
+    },
+    "related": "Aussi",
+    "notFoundLabel": "404 · ÉTUDE DE CAS INTROUVABLE",
+    "notFoundHeadline": "Aucun système avec cet identifiant.",
+    "notFoundBody": "Le projet recherché a été déplacé, n'a jamais été publié, ou n'existe que dans le lab."
+  },
+  "preview": {
+    "label": "APERÇU"
+  },
+  "topology": {
+    "caption": "FIG · 01 — Topologie de production",
+    "liveTag": "En direct",
+    "title": "Topologie de production",
+    "desc": "Neuf nœuds — Utilisateur, Edge/CDN, Runtime Next.js, API, Auth, Base de données, Cloud, Services IA, Observabilité — reliés par neuf arêtes directionnelles.",
+    "hoverHint": "Survolez un nœud — les chemins s'illuminent.",
+    "nodeStats": "9 nœuds · 9 arêtes · 1 observateur"
+  },
+  "notFound": {
+    "label": "404 · PAGE INTROUVABLE",
+    "headline": "Signal perdu.",
+    "body": "Aucun système ne répond à cette adresse. Retour à l'index."
+  },
+  "footer": {
+    "builtBy": "Conçu et déployé par",
+    "allRights": "Tous droits réservés",
+    "versionTag": "v0.1 · prototype"
+  }
+}
