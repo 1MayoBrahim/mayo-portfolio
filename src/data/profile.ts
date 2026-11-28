@@ -24,8 +24,8 @@ export const profile = {
     "Headless CMS & Odoo",
   ],
   contact: {
-    email: "hello@brahim-mayo.dev",
-    github: "https://github.com/",
+    email: "hello@mayoportfolio.dev",
+    github: "https://github.com/1MayoBrahim",
     linkedin: "https://www.linkedin.com/in/",
   },
 } as const;

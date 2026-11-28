@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { profile } from "@/data/profile";
 
-const FALLBACK_SITE_URL = "https://brahim-mayo.dev";
+const FALLBACK_SITE_URL = "https://mayoportfolio.dev";
 
 function readSiteUrl(): string {
   const raw = (process.env.NEXT_PUBLIC_SITE_URL ?? "").trim();
